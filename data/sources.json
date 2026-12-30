@@ -1,0 +1,167 @@
+[
+  {
+    "slug": "the-hindu-sci-tech",
+    "name": "The Hindu — Sci-Tech",
+    "feedUrl": "https://www.thehindu.com/sci-tech/feeder/default.rss",
+    "siteUrl": "https://www.thehindu.com/sci-tech/",
+    "defaultRegion": "india",
+    "categoryHints": ["science", "india"],
+    "trustTier": 1,
+    "active": true,
+    "notes": "Verify live RSS URL during first ingest run."
+  },
+  {
+    "slug": "the-hindu-national",
+    "name": "The Hindu — National",
+    "feedUrl": "https://www.thehindu.com/news/national/feeder/default.rss",
+    "siteUrl": "https://www.thehindu.com/news/national/",
+    "defaultRegion": "india",
+    "categoryHints": ["india"],
+    "trustTier": 1,
+    "active": true,
+    "notes": "High volume; Gate 1 AI filters out negative/routine politics."
+  },
+  {
+    "slug": "indian-express-india",
+    "name": "The Indian Express — India",
+    "feedUrl": "https://indianexpress.com/section/india/feed/",
+    "siteUrl": "https://indianexpress.com/section/india/",
+    "defaultRegion": "india",
+    "categoryHints": ["india"],
+    "trustTier": 1,
+    "active": true,
+    "notes": "Verify feed rate limit and RSS availability."
+  },
+  {
+    "slug": "down-to-earth",
+    "name": "Down To Earth",
+    "feedUrl": "https://www.downtoearth.org.in/rss/all",
+    "siteUrl": "https://www.downtoearth.org.in/",
+    "defaultRegion": "india",
+    "categoryHints": ["india", "planet", "science"],
+    "trustTier": 1,
+    "active": true,
+    "notes": "Strong India environment, water, and rural innovation reporting."
+  },
+  {
+    "slug": "mongabay-india",
+    "name": "Mongabay India",
+    "feedUrl": "https://india.mongabay.com/feed/",
+    "siteUrl": "https://india.mongabay.com/",
+    "defaultRegion": "india",
+    "categoryHints": ["india", "planet", "animals"],
+    "trustTier": 1,
+    "active": true,
+    "notes": "High-trust conservation and wildlife journalism in India."
+  },
+  {
+    "slug": "the-better-india",
+    "name": "The Better India",
+    "feedUrl": "https://www.thebetterindia.com/feed/",
+    "siteUrl": "https://www.thebetterindia.com/",
+    "defaultRegion": "india",
+    "categoryHints": ["india", "kindness", "comeback"],
+    "trustTier": 2,
+    "active": true,
+    "notes": "High hit rate for Indian kindness/comeback stories; watch for occasional sponsor/PR tone in Gate 1."
+  },
+  {
+    "slug": "the-guardian-science",
+    "name": "The Guardian — Science",
+    "feedUrl": "https://www.theguardian.com/science/rss",
+    "siteUrl": "https://www.theguardian.com/science",
+    "defaultRegion": "world",
+    "categoryHints": ["science", "world"],
+    "trustTier": 1,
+    "active": true,
+    "notes": "Global science breakthroughs and field trials."
+  },
+  {
+    "slug": "the-guardian-environment",
+    "name": "The Guardian — Environment",
+    "feedUrl": "https://www.theguardian.com/environment/rss",
+    "siteUrl": "https://www.theguardian.com/environment",
+    "defaultRegion": "world",
+    "categoryHints": ["planet", "animals", "world"],
+    "trustTier": 1,
+    "active": true,
+    "notes": "Filter strictly for progress/recovery stories."
+  },
+  {
+    "slug": "bbc-science-environment",
+    "name": "BBC — Science and Environment",
+    "feedUrl": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+    "siteUrl": "https://www.bbc.com/news/science_and_environment",
+    "defaultRegion": "world",
+    "categoryHints": ["science", "planet", "animals"],
+    "trustTier": 1,
+    "active": true,
+    "notes": "Reliable global science and climate reporting."
+  },
+  {
+    "slug": "nature-news",
+    "name": "Nature News",
+    "feedUrl": "https://www.nature.com/nature.rss",
+    "siteUrl": "https://www.nature.com/news",
+    "defaultRegion": "world",
+    "categoryHints": ["science"],
+    "trustTier": 1,
+    "active": true,
+    "notes": "Peer-reviewed science news; watch for paywalled full articles."
+  },
+  {
+    "slug": "sciencedaily-top",
+    "name": "ScienceDaily — Top Science",
+    "feedUrl": "https://www.sciencedaily.com/rss/top/science.xml",
+    "siteUrl": "https://www.sciencedaily.com/",
+    "defaultRegion": "world",
+    "categoryHints": ["science", "planet"],
+    "trustTier": 2,
+    "active": true,
+    "notes": "University press-release digest; Gate 1 must penalize early lab hype."
+  },
+  {
+    "slug": "mongabay-global",
+    "name": "Mongabay Global",
+    "feedUrl": "https://news.mongabay.com/feed/",
+    "siteUrl": "https://news.mongabay.com/",
+    "defaultRegion": "world",
+    "categoryHints": ["planet", "animals", "world"],
+    "trustTier": 1,
+    "active": true,
+    "notes": "Strong conservation and habitat recovery coverage."
+  },
+  {
+    "slug": "reasons-to-be-cheerful",
+    "name": "Reasons to be Cheerful",
+    "feedUrl": "https://reasonstobecheerful.world/feed/",
+    "siteUrl": "https://reasonstobecheerful.world/",
+    "defaultRegion": "world",
+    "categoryHints": ["world", "comeback", "kindness", "planet"],
+    "trustTier": 2,
+    "active": true,
+    "notes": "Solutions journalism focused on replicable fixes."
+  },
+  {
+    "slug": "positive-news",
+    "name": "Positive News",
+    "feedUrl": "https://www.positive.news/feed/",
+    "siteUrl": "https://www.positive.news/",
+    "defaultRegion": "world",
+    "categoryHints": ["world", "kindness", "comeback", "planet"],
+    "trustTier": 2,
+    "active": true,
+    "notes": "Constructive journalism; verify primary facts in Gate 3."
+  },
+  {
+    "slug": "grist-climate",
+    "name": "Grist",
+    "feedUrl": "https://grist.org/feed/",
+    "siteUrl": "https://grist.org/",
+    "defaultRegion": "world",
+    "categoryHints": ["planet", "science", "world"],
+    "trustTier": 2,
+    "active": true,
+    "notes": "Climate solutions and community resilience."
+  }
+]

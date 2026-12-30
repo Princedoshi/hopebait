@@ -1,0 +1,45 @@
+{
+  "name": "hopebait",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "validate:stories": "tsx scripts/validate-stories.ts",
+    "validate:sources": "tsx scripts/validate-sources.ts",
+    "test:pipeline": "tsx scripts/test-pipeline.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:push": "drizzle-kit push",
+    "db:seed": "tsx scripts/seed-db.ts",
+    "ingest": "tsx scripts/run-ingest.ts",
+    "ingest:dry-run": "tsx scripts/run-ingest.ts --dry-run --mock-ai"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "dotenv": "^18.0.10",
+    "drizzle-orm": "^0.45.4",
+    "linkedom": "^0.18.15",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "postgres": "^4.4.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "rss-parser": "^3.13.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "drizzle-kit": "^0.31.11",
+    "eslint": "^9.39.0",
+    "eslint-config-next": "^16.5.3",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}
