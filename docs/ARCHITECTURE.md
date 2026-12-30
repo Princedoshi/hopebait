@@ -250,11 +250,12 @@ The app deliberately separates server-owned content from device-owned reading st
 | Layer | Files | Status |
 | --- | --- | --- |
 | Public app (feed, filters, hope meter, share, saved, detail pages, PWA, offline) | `src/app/**`, `src/components/**`, `src/hooks/**`, `src/lib/**`, `public/sw.js` | Built — reads JSON only |
-| DB schema + connection + config | `src/db/schema.ts`, `src/db/index.ts`, `drizzle.config.ts` | Defined — nothing in `src/app` imports it; no migrations generated (`drizzle/` missing) |
+| DB schema + connection + config | `src/db/schema.ts`, `src/db/index.ts`, `drizzle.config.ts` | Defined — nothing in `src/app` imports it; SQL migration generated in `drizzle/0000_tired_vapor.sql` |
+| Migrations + env loading | `scripts/migrate-db.ts`, `scripts/load-env.ts` (`npm run db:migrate`) | Built — not yet applied to a live database |
 | Source config + seed | `data/sources.json`, `scripts/seed-db.ts`, `scripts/validate-*.ts` | Works (needs a real `DATABASE_URL`) |
 | Fetcher / Gate 0 / URL safety | `src/pipeline/fetcher.ts`, `rules.ts`, `url.ts`, `source-schema.ts` | Built, not called by anything |
-| Ingest runner | `scripts/run-ingest.ts` (referenced by `npm run ingest`) | Missing |
-| AI Gates 1–3 (Gemini/mock provider) | `.env.example` expects them; `npm run test:pipeline` → `scripts/test-pipeline.ts` | Missing |
+| Ingest runner | `scripts/run-ingest.ts` | Missing (not yet in `package.json`) |
+| AI Gates 1–3 (Gemini/mock provider) | `.env.example` expects them | Missing |
 | Admin review inbox `/admin` | `ADMIN_SECRET` in `.env.example` | Missing |
 | Cache revalidation | `REVALIDATE_URL`, `REVALIDATE_SECRET` | Missing (`/api/revalidate`) |
 | GitHub Actions cron workflow | — | Missing |
@@ -263,4 +264,4 @@ The app deliberately separates server-owned content from device-owned reading st
 Known drifts to fix before building Phase 2:
 
 - `README.md` still describes Phase 1 only ("no backend / no DB / no AI").
-- `package.json` references two scripts that do not exist: `ingest` (`scripts/run-ingest.ts`) and `test:pipeline` (`scripts/test-pipeline.ts`).
+- `npm run ingest` and `npm run test:pipeline` were removed from `package.json` until the ingest runner and pipeline tests exist.

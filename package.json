@@ -10,12 +10,10 @@
     "typecheck": "tsc --noEmit",
     "validate:stories": "tsx scripts/validate-stories.ts",
     "validate:sources": "tsx scripts/validate-sources.ts",
-    "test:pipeline": "tsx scripts/test-pipeline.ts",
     "db:generate": "drizzle-kit generate",
+    "db:migrate": "tsx scripts/migrate-db.ts",
     "db:push": "drizzle-kit push",
-    "db:seed": "tsx scripts/seed-db.ts",
-    "ingest": "tsx scripts/run-ingest.ts",
-    "ingest:dry-run": "tsx scripts/run-ingest.ts --dry-run --mock-ai"
+    "db:seed": "tsx scripts/seed-db.ts"
   },
   "dependencies": {
     "@mozilla/readability": "^0.6.0",

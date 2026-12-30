@@ -37,10 +37,32 @@ Open [http://localhost:3000](http://localhost:3000).
 | --- | --- |
 | `npm run dev` | Start the local development server |
 | `npm run validate:stories` | Validate `data/stories.json` with Zod |
+| `npm run validate:sources` | Validate `data/sources.json` with Zod |
 | `npm run typecheck` | Run TypeScript type checking (`tsc --noEmit`) |
 | `npm run lint` | Run ESLint |
 | `npm run build` | Create a production build |
 | `npm run start` | Serve the production build locally |
+| `npm run db:generate` | Generate SQL migrations from `src/db/schema.ts` into `drizzle/` |
+| `npm run db:migrate` | Apply migrations from `drizzle/` to `DATABASE_URL` |
+| `npm run db:push` | Push schema directly to the database (dev shortcut) |
+| `npm run db:seed` | Upsert `data/sources.json` and `data/stories.json` into Postgres |
+
+### Database setup (Phase 2, in progress)
+
+The public app still reads `data/stories.json`. The Postgres schema, migrations, and
+seed script are ready for the ingestion pipeline and admin review work.
+
+1. Create a Postgres database (Supabase or Neon are both supported) and copy the
+   connection string.
+2. Copy `.env.example` to `.env.local` and set `DATABASE_URL`.
+   Scripts and `drizzle.config.ts` load `.env.local` first, then `.env`
+   (via `scripts/load-env.ts`).
+3. Apply the migrations and seed the sample data:
+
+```bash
+npm run db:migrate
+npm run db:seed
+```
 
 ---
 
